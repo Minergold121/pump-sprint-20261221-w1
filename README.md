@@ -6,7 +6,7 @@
 
 A capital-preservation paper-trading bot for make.fun's Pump.fun 6H Paper Sprint:
 it puts real size only on coins deep into their bonding curve (real reserves above
-~42 SOL) whose creator has never sold and whose recent flow is still buy-dominated,
+~52 SOL) whose creator has never sold and whose recent flow is still buy-dominated,
 exits with a take-profit, trailing stop, hard stop and time stop, and otherwise
 holds cash. Small 0.012 SOL filler round trips on liquid coins cover the
 20-distinct-coin guardrail. Deterministic, standard-library Python.

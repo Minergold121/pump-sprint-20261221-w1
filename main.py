@@ -3,7 +3,7 @@
 Idea, from studying the kit's dev window: chasing early momentum loses after the
 2-slot latency and ~1.25% curve fees per side, because the pump is usually over
 by the time a fill lands. The one pocket that held up was coins already deep
-into their bonding curve (real reserves above ~42 SOL, on the way to the ~85 SOL
+into their bonding curve (real reserves above ~52 SOL, on the way to the ~85 SOL
 completion) whose creator had never sold and whose recent flow was still
 buy-dominated: those either complete (price roughly doubles from there) or at
 least offer a trailing-stop exit. So the bot concentrates its real size there,
@@ -28,7 +28,7 @@ import makefun_bot
 SOL = 1_000_000_000
 
 # Main (graduation-track) entries.
-MAIN_MIN_REAL_SOL = 42.0        # real quote reserves needed before size goes on
+MAIN_MIN_REAL_SOL = 52.0        # real quote reserves needed before size goes on
 MAIN_FLOW_FREE_SOL = 55.0       # above this, flow confirmation is skipped
 MAIN_MAX_AGE_SLOTS = 8000       # stale coins that crawled here rarely complete
 MAIN_MIN_FLOW_SOL = 4.0         # buy volume in the last FLOW_WINDOW slots
