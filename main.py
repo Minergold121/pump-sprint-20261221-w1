@@ -170,10 +170,13 @@ class Bot:
                 peak_ret = 0.0
                 if meta.get("entry_price"):
                     peak_ret = meta["peak_price"] / meta["entry_price"] - 1
+                coin = self.coins.get(mint)
+                creator_dumped = coin is not None and coin.creator_sold
                 reason = (
                     ret >= MAIN_TAKE_PROFIT
                     or ret <= MAIN_STOP_LOSS
                     or age >= MAIN_TIME_STOP
+                    or (creator_dumped and ret < 0)
                     or (peak_ret >= MAIN_TRAIL_ARM
                         and price <= meta["peak_price"] * (1 - MAIN_TRAIL))
                 )
